@@ -60,12 +60,6 @@ Currently focused on becoming a Fullstack Developer with strong foundations in B
 
 ---
 
-# 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=genilsonJunior21&show_icons=true)
-
----
-
 # 🔥 Goals for 2026
 
 - Build complete Fullstack applications
